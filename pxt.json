@@ -1,0 +1,28 @@
+{
+    "name": "FroggyDash",
+    "description": "It's geometry dash... but better! The names are throwbacks to real geometry dash levels!",
+    "dependencies": {
+        "device": "*",
+        "sprite-fx": "github:kohanmathers/makecodespritefx#v1.2.0",
+        "arcade-mini-menu": "github:riknoll/arcade-mini-menu#v0.1.0"
+    },
+    "files": [
+        "main.blocks",
+        "main.ts",
+        "README.md",
+        "assets.json",
+        "tilemap.g.jres",
+        "tilemap.g.ts"
+    ],
+    "testFiles": [
+        "test.ts"
+    ],
+    "targetVersions": {
+        "target": "4.0.14",
+        "targetId": "arcade"
+    },
+    "supportedTargets": [
+        "arcade"
+    ],
+    "preferredEditor": "blocksprj"
+}

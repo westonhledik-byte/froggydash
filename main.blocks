@@ -1,0 +1,841 @@
+<xml xmlns="https://developers.google.com/blockly/xml"><variables><variable id="eF}GCR^+JMY5{2ovm1Az">mySprite</variable><variable id=")jJK5lo.Qyl7DP16o#}a">value</variable><variable id="oD6Vo,a=;aM)!!}vLgEB">list</variable><variable id="W/D{)8~m{@`/p]_ltJfU">mySprite2</variable><variable id="x*iVV,=(_[e`k3p,9LzU">mySprite3</variable><variable id="68Brz]eh0b)?dN5R~5?$">is flipped</variable><variable id="43*d^c;tG/x@d[^rivPQ">levelselect</variable><variable id="%cMA#9=0{{Dhm:;(o#k?">myMenu</variable><variable id="eZ}k!+WLe0Lm*7WLBEc1">gamelevel</variable><variable id="t/0jC@F@ao;~21F{FC)L">myMenu2</variable><variable id="m-Jdspcm_|,=9e^=0trn">allowed</variable><variable type="KIND_SpriteKind" id="2]f.7fS4*.4.YsU/hq(e">Player</variable><variable type="KIND_SpriteKind" id="(jje31le:#ZnY|xS74WN">Projectile</variable><variable type="KIND_SpriteKind" id="oiOUV#Z|h0y+1i8bOt[-">Food</variable><variable type="KIND_SpriteKind" id="67=89s~QSKqY^UXJJ(uR">Enemy</variable><variable type="KIND_SpriteKind" id="{fmji;~`5U;P~E6~EijU">MiniMenu</variable></variables><block type="pxt-on-start" id="d!M-u]Trv|dTVZ7|Z|3N" x="0" y="0"><statement name="HANDLER"><block type="gamesetbackgroundimage" id="pujT){a[Cj/cJ)OrR=Q,"><value name="img"><shadow type="background_image_picker" id="H(-X5wyo~:8d7bWpY)bP"><field name="img">img`
+9999999999999999bbbbbb66666666b777777777777777777777777777777777777d7669999999999999999999999999bbbbbb66666666b777777777777777777777777777777777777d766999999999
+999999999999999997bbbbbbbbbbbbb7777777777777777777777777777777777777666999999999999999999999999997bbbbbbbbbbbbb7777777777777777777777777777777777777666999999999
+99999999999999999997bbbbbbbbbbb677777777777777777777777777777777777666799999999999999999999999999997bbbbbbbbbbb6777777777777777777777777777777777776667999999999
+9999999999999999999997bbbbbbbbb66777777777777777777777777777777777666699999999999999999999999999999997bbbbbbbbb6677777777777777777777777777777777766669999999999
+9999999999999999999999999999999667777777777777777777777777777777766669999999999999999999999999999999999999999996677777777777777777777777777777777666699999999999
+9999999999999999999999999999999766777777777777777777777777777777666699999999999999999999999999999999999999999997667777777777777777777777777777776666999999999999
+9999999999999999dddd99ddddd9999966677777777777777777777777777766666999999999999999999999999999999999999999999999666777777777777777777777777777666669999999999999
+9999999999999999d11dddd1d1ddddddffffff777777777777777ffffff766666699999999999999999999999999999999999dddddddddddd66667777777777777777777777766666699999999999999
+9999999999999999d111dd11d11ddfffffffff6667777777777ffffffff6666679fffff999999999999999999999999999dddddddddddddddd6666666777777777777777766666667999999999999999
+999999999dddd9ddd111d111d1ffffffffffffdd666666666ffffffffff6667999fffffffffffffffff9999999999999dddddddddddddddddddd66666666666666666666666666799999999999999999
+999999999d11ddddfffff11fffffffffffffff1d6666666ffffffffffff6799999ffffffffffffffffffffffffffffdddddddddddddddddddddddd666666666666666666666679999999999999999999
+999999999d111dddffffffffffffffffffffff1dd6666ffffffffffffff9999999ffffffffffffffffffffffffffffdddddddddddfffffddddddddddd666666666666666679999999999999999999999
+999999999d1111ddffffffffffffffffffff111ddddfffffffffffffffff999999ffffffffffffffffffffffffffffddddddddddffffffddddddddddddddd77779999999999999fffff9999999999999
+999999999d11111dfffffffffffffffffd11111ddfffffffffffffffffff999999ffffffffffffffffffffffffffffddddddddddffffffdddddddddddddddd7779fffff9999999ffffff999999999999
+999999999d11111dffffffffffffff1ddd1111dddffffffffffff1fffffff99999fffff11111111fffffffffffffffdddddddddfffffff77ddddddddddddddd799fffff9999999ffffffff9999999999
+999999999dd11111fffffffffffdddddd11111dddffffffffff111ffffffff999bffffff111711111111111ffffffdddddddddffffffff777777ddddddddddd79ffffff9999999fffffffff666679999
+9999999999d11111ffffffff5ddddddd11111dd7dffffffff111111ffffffff99bffffff111111711111111ffffffddddddddffffffffd7777777777dddddd799ffffff9999999ffffffffff6666ffff
+79999ddd99dd1111fffff5d555dddddd1111ddd7dffffff11111111ffffffff997ffffff1fffff11fffff11ffffffddddddddffffffffddd777777777777d799fffffff99999999ffffffffff66fffff
+66999d11ddddd111fffff55555d5dddd111ddddd1fffff1111111111ffffffff99ffffff1fffff11fffff11ffffffdddddddffffffffdddddd77999777777999fffffff9966b7999ffffffffffffffff
+66699d1111dddd11fffff5555555dd11d1ddddd11fffff11111111111ffffffff99fffff1fffff11fffff11fffff77dddddffffffffddddddddd79999999999fffffff996666667999ffffffffffffff
+666799d1111dddddffffffd555511111ddddd1111fffff111111111111fffffff99fffff1fffff11fffff1ffffff9777ddffffffffddddddd777fffff999999fffffff966666666b999fffffffffffff
+666699dd11111dddffffff1d5d11111dddd111111fffff1111111111fffffffffb9fffffffffff11fffff1ffffff99777fffffffff777ffffffffffff99999fffffff966666666666b99ffffffffffff
+6666977ddd11111dfffffffffff111ddd11111dddfffff11111116fffffffffff66ffffff1111111111111ffffff99997ffffffffffffffffffffffff9999ffffffff6666666666666677ffffffffff6
+667777777dddd111fffffffffffffdd1111ddddddfffff111111fffffffffffff66ffffff1111111111111ffffff9999fffffffffffffffffffffffff9ffffffffff966666666666666666ffffffff66
+7777777111111ddddffffffffffffffddddd11111fffff111fffffffffffff66666ffffff111111111111ffffff9999ffffffffffffffffffffffffff9ffffffffffff6666666fffff666666ffffff67
+77777771111111111fffffffffffffffff1111111fffffffffffffffffffff666666fffff111111111111ffffff799ffffffffffffffffffffffffff99fffffffffffffffff6ffffff6666666fffff77
+777777777111111ddfffffffffffffffffff11177fffffffffffffffffff66666666fffff111111111111ffffff699fffffffffffffffffffffffff99dffffffffffffffffffffffff6666666fffff77
+77777777777777dd7fffffdfffffffffffffff779fffffffffffffffff6666666666fffff111111111111ffffff67ffffffffffffffdd79ffffffff99dffffffffffffffffffffffff6666666fffff77
+777777777ddddd771fffff11dfffffffffffffddffffffffffffffff766666666666ffffff11111111111fffff77ffffffff77777777d7ffffffffddddffffffffffffffffffffffff6666666fffff77
+77777777ddddd7711fffff111ddffffffffffffffffffffffffff7bb777666666666ffffff1111111111ffffff77fffffffff7777777dffffffff11dd1fffffffdfffffffffffffff66666667fffff77
+7777777ddddd77111ffffff111dd77ffffffffffffffffffffff99bbb67766666666ffffff1111111111ffffff77fffffffffff77777dfffffffd111dfffffff1111111ffffffffff6666667ffffff77
+777777777ddd71111ffffff111ddd67dfffffffffffffffffffff99bbb6666666666ffffff1111111111ffffff77fffffffffffff77dffffffffdd111fffffff111111111fffffff66666667ffffff77
+777777777777d111dffffff1111d7669ddddd9ffffffffffffffff99bbbbbb6666666fffff1111111fffffffff77fffffffffffffffffffffff1dd11fffffff1111111111fffffff666666b7ffffff77
+7777777777777ddd7ffffff1111d6669999999ffffffffffffffffff97bbbbbbbbbbbffffffffffffffffffff777777fffffffffffffffffff11ddd1fffffffff1111111fffffffbbbbbbbb7ffffff77
+777777777777777777fffffd111d66799999999999fffffffffffffff997bbbbbbbbbffffffffffffffffffff77777777fffffffffffffffff111dddffffffffffff1111fffffffbbbbbbbb6fffff777
+777777777777777777fffff7ddd666999999999999fffff9ffffffffff9997bbbbbbbffffffffffffffffffff7777777777fffffffffffffff1111ddffffffffffffffffffffffbbbbbbbbb6fffff777
+777777777777777777fffff7766669999999999999ffffff9fffffffff99999999999ffffffffffffffffffff777777777777fffffffffffff1111ddffffffffffffffffffffffddd999999ffffff777
+777777777777777777fffff7666699999999999999ffffff99ffffffff99999999999ffffffffffffffff7777777777777777777ffffffffffd111dddd5ffffffffffffffffffd11d999999ffffff777
+777777777777777777fffff6666999999999999999ffffff9999ffffff999999999999ffffffff777777777777777777777777666dffffffffdd1d11dd555ffffffffffffffff111d999999ffffff777
+777777777777777777fffff6669999999999999999ffffff99999fffff999dddddddddddd666677777777777777777777777666666ddffffffdddd111115555dfffffffffffff11ddddddddffffff777
+677777777777777776ffffff7999999999999999999fffff9999999999dddddddddddddddd666666677777777777777776666666799dd111111dddd11111d5d11111fffffffff1dddddddddfffff6666
+666666666666666666ffffff99999999999999999999999999999999dddddddddddddddddddd66666666666666666666666666799999dddd11111ddd11111d11111ddddffffffddddddddddddddd6666
+666666666666666666ffffff999999999999999999999999999999dddddddddddddddddddddddd666666666666666666666679999999ddddddd1111dd11ddddd11ddd1111dddd777dddddddddddddd66
+d66666666666666667ffffff99999999999999999999999999999dddddddddddddddddddddddddddd66666666666666667999999999d111111ddddddddd11111ddddddddd1111117dddddddddddddddd
+ddddd77779999999999fffff9999999999999999999999999999ddddddddddddddddddddddddddddddddd777799999999999999999977111111111dddd1111111dddd11111111117dddddddddddddddd
+dddddd777999999999999999999999999999999999999999999ddddddddddddddddddddddddddddddddddd777999999999999999999977711111dddddddd111dddddddd11111177ddddddddddddddddd
+ddddddd79999999999999999999999999999999999999999999dddddddddddddddd77777ddddddddddddddd7999999999999999999999977dddddd111ddddddddd11d7dd77777dddddd77777dddddddd
+ddddddd799999999999999999b6666666667999999999999997dddddddddddddddddd7777777ddddddddddd799999999999999999b6677dddd77111111dddd111d111177ddddddddddddd7777777dddd
+dddddd7999999999999999999bb666666666667999999999997ddddddddddddddddddd7777777777dddddd7999999999999999999bb77dddd771111117ddd1111d1111177ddddddddddddd7777777777
+7777d799999999999999999997b6666666666666799999999997dddddddddddddddddddd777777777777d799999999999999999997b677777711111177dd11111dd1111177dddddddddddddd77777777
+7777799999999999966b7999997b6666666666666699999999977ddddddddddddddddddddd7799977777799999999999966b7999997b6666d11111d766dd1111dd9d111117dddddddddddddddd779997
+999999999999999966666679999bb6666666666666699999999977dddddddddddddddddddddd7999999999999999999966666679999bb6666ddddd6666d11111d999dd111ddddddddddddddddddd7999
+99999999999999966666666b9997b666666666666667999999999777ddddddddddddddddd777799999999999999999966666666b9997b6666666666666d1111d999997ddddddddddddddddddd7777999
+9999999999999966666666666b99bb666666666666669999999999777777777777777777777799999999999999999966666666666b99bb666666666666d111d999999977777777777777777777779999
+99999999999996666666666666677b6666666666666697777669999977777777777777777999999999999999999996666666666666677b6666666666666ddd7776699999777777777777777779999999
+9999999999999666666666666666666666666666667777777769999999999999999999999999999999999999999996666666666666666666666666666677777777699999999999999999999999999999
+9999999999996766666666666666666666666667777777777769999999999999667999999999999999999999999967666666666666666666666666677fffff7777699999999999996679999999999999
+999999999999b76666666666666666666666677777777777776799999999996677dd799999999999999999999999b7666666666666666666666667777fffff77776799999999996677dd799999999999
+999999999999b676666666666666666666677777777777777776999999996677777d779999999999999999999999b676666666666666666666677777ffffff777776999999996677777d779999999999
+9999999999997b77666666666666666666777777777777777776799999667777777dd799999999999999999999997b77666666666666666666777777ffffff777776799999667777777dd79999999999
+9999999999999bb776fffff666666666677777777777777777776999667777777777d769999999999999999999999bb77fffff66666666666777777fffffff7777776999667777777777d76999999999
+9999999999999fffffffffff6666666677777777777777777777666ffffffff77777d7699999999999999999999997bfffffff6666666666777777ffffffff7777776666777777777777d76999999999
+9999999999999fffffffffffff6666677777777777777777777766ffffffffff7777d7699999999999999999999999ffffffff6666666667777777fffffff77777776677777777777777d76999999999
+9999999999999ffffffffffffff666677777777777777777777777fffffffffff77dd66999999999999999999999ffffffffff666666666777777ffffffff7777777777777777777777dd66999999999
+9999999999999fffffffffffffff66b7777777777777777777777fffffffffffff7d76699999999999999999999fffffffffff66666666b777777fffffff7777777777fffff77777777d766999999999
+9999999999999fffffbffffffffffbb7777777777777777777777fffffffffffff77666999999999999999999ffffffffffffbbbbbbbbbb77777fffffff77777777777fffff777777777666999999999
+9999999999999fffff17fffffffffff6777777777777777777777ffffffffffffff666799999999999999999fffffffffff7bbbbbbbbbbb67777fffffff77777777777ffffff77777776667999999999
+9999999999999fffff1117ffffffffff67777777777777777777fffffffffffffff6669999999999999999ffffffffffff9997bbbbbbbbb6677fffffff777777777777ffffff77777766669999999999
+9999999999999ffffffff11ffffffffff7777777777777777777ffffff1ffffffff669999999999999999fffffffffff9999999999999996677fffffff777777777777fffffff7777666699999999999
+9999999999999ffffffff111ffffffffff77777777777777777fffffff1ffffffff6999999999999999ffffffffffff9999999999999999766fffffff7777777777777ffffffff776666999999999999
+9999999999999ffffffff111ffffffffffff777777777777777fffffff1ffffffff999999999999999fffffffffff999999999999999999966fffffff77777777777777fffffff666669999999999999
+9999999999999ffffffff111fffffffffffff77777777777777ffffff11fffffff99999999999999ffffffffffff999999999ddddddddddddfffffff777777777777777ffffffff66699999999999999
+9999999999999ffffffff111ffffffffffffff666777777777fffffff11fffffff9999999999999fffffffffff99999999ddddddddddddddffffffff6777777777777777fffffff67999999999999999
+9999999999999fffff111111ffffffffffffff666666666666ffffff1111fffffff9999999999ffffffffffff9999999ddddddddddddddddfffffffffffffffffffffffffffffffff999999999999999
+9999999999999fffff111111111111ffffffff66666666666fffffffffffffffffff99999999fffffffffff9999999dddddddddddddddddffffffffffffffffffffffffffffffffff999999999999999
+9999999999999fffff11111111111111ffffffddd66666666fffffffffffffffffff999999ffffffffffff9999999ddddddddddddddddddffffffffffffffffffffffffffffffffff999999999999999
+999999999999dfffff1111111111111fffffffddddddd777ffffffffffffffffffff99999fffffffffff99999999ddddddddddddddddddfffffffffffffffffffffffffffffffffff999999999999999
+99999999999ddfffff11111111111fffffffdddddddddd77fffffffffffffffffffff9999ffffffffff99999999dddddddddddddddddddffffffffffffffffffffffffffffffffffff99999999999999
+99999999999ddfffff1111111117ffffffffddddddddddd7ffffffffffffffffffffff999ffffffffffffff9999dddddddddddddddd77fffffffddddddddddd799999999999fffffff99999999999999
+99999999997ddfffff111111111fffffffffdddddddddddfffffff999999999fffffff666ffffffffffffffffffddddddddddddddddddfffffffddddddddddd7999999999999fffffff6666666679999
+99999999997ddfffff1111111fffffffffff7777dddddd7ffffff9999999999ffffffff66ffffffffffffffffffffffdddddddddddddfffffff77777dddddd79999999999999ffffffff666666666679
+799999999997dfffff111111fffffffffff777777777d7fffffff99999999999fffffff66666fffffffffffffffffffffffdddddddddfffffff777777777d7999999999999999fffffff666666666666
+6699999999977fffff11111ffffffffffd779997777779fffffff999966b79999fffffff6666666fffffffffffffffffffffffdddddfffffff7799977777799999999999966b7ffffffff66666666666
+6669999999997fffff111fffffffffffdddd7999999999ffffff9999666666799fffffff66666666666fffffffffffffffffffddddffffffffdd79999999999999999999666666fffffff66666666666
+6667999999999fffff11fffffffffffdd777799999999fffffff99966666666b99fffffff66666666667999fffffffffffffffddddfffffff777799999999999999999966666666fffffff6666666666
+6666999999999fffff7ffffffffff7777777999999999ffffff99966666666666bfffffff666666666669999999fffffffffff777ffffffff777999999999999999999666666666fffffff6666666666
+6666977776699fffffffffffffff77777999999999999ffffff9966666666666666fffffff666666666697777669999fffffff777fffffff79999999999999999999966666666666fffffff666666666
+6677777777699ffffffffffffff999999999999999999ffffff9966666666666666fffffff66666666777777776ffffffffff999fffffff999999999999999999999966666666666fffffff666666666
+7777777777699ffffffffffff679999999dddd99dddddfffff996766666666666666fffffff6666777777777fffffffffffff999fffffff9999999999999999999996766666666666ffffff666666667
+7777777777679fffffffffff77dd799999d11dddd1d1dfffff99b766666666666666fffffff6677777777ffffffffffffffff966ffffff9999999999999999999999b766666666666ffffff666666777
+7777777777769ffffffffff7777d779999d111dd11d11dd99dddb6766666666666666ffffff777777ffffffffffffffffffff677ffffff9999999999999999999999b6766666666666fffff666677777
+77777777777679fffffff777777dddd9ddd111d111d111dddd1d7bdddd66666666666ffffff777fffffffffffffffffffff67777fffff799999999999999999999997b77666666666666666666777777
+777777777777699966777777777d11ddddd111d111d1111dd11d9dd11d666666666666fffff7fffffffffffffffffff9667777777777d769999999999999999999999bb7766666666666666667777777
+777777777777666677777777777d111dddd1111d1111111d111ddd111d766666666666667777ffffffffffffffff6666777777777777d7699999999999999999999997bb777666666666666677777777
+777777777777667777777777777d1111dddd111d1111111111ddd1111d776666666666677777fffffffffffff7776677777777777777d7699999999999999999999999bbb67766666666666777777777
+777777777777777777777777777d11111ddd11111111111111dd11111d666666666666677777fffffffff7777777777777777777777dd66999999999999999999999999bbb6666666666666777777777
+777777777777777777777777777d11111ddd1111111111d11ddd1111ddbbbb66666666b77777ffffff7777777777777777777777777d7669999999999999999999999999bbbbbb66666666b777777777
+777777777777777777777777777dd11111ddd1111dd11dddddd11111ddbbbbbbbbbbbbb7777777777777777777777777777777777777666999999999999999999999999997bbbbbbbbbbbbb777777777
+7777777777777777777777777776d111111dd11ddd5ddddddd11111dd997bbbbbbbbbbb677777777777777777777777777777777777666799999999999999999999999999997bbbbbbbbbbb677777777
+77777777777777777777777ddd66dd111111ddd5d555dddddd1111ddd9ddddbbbbbbbbb66777777777777777777777777777777777666699999999999999999999999999999997bbbbbbbbb667777777
+77777777777777777777777d11ddddd111ddddd55555d5dddd111ddddd1111d9999999966777777777777777777777777777777776666999999999999999999999999999999999999999999667777777
+77777777777777777777777d1111dddd11d11dd5555555dd11d1ddddd1111dd9999999976677777777777777777777777777777766669999999999999999999999999999999999999999999766777777
+777777777777777777777766d1111ddddddd111dd555511111ddddd11111dd99999999996667777777777777777777777777776666699999999999999999999999999999999999999999999966677777
+777777777777777777776666dd11111ddddd11111d5d11111dddd111111dddddddddddddd66667777777777777777777777766666699999999999999999999999999999999999dddddddddddd6666777
+6777777777777777766666667ddd11111dddd11111d11111ddd11111dddddddddddddddddd6666666777777777777777766666667999999999999999999999999999999999dddddddddddddddd666666
+666666666666666666666679777dddd1111ddd11ddddd11dd1111ddddddddddddddddddddddd666666666666666666666666667999999999999999999999999999999999dddddddddddddddddddd6666
+6666666666666666666679997111111ddddddddd11111ddddddddd111111dddddddddddddddddd66666666666666666666667999999999999999999999999999999999dddddddddddddddddddddddd66
+d6666666666666666799999971111111111dddd1111111dddd11111111177dddddddddddddddddddd6666666666666666799999999999999999999999999999999999ddddddddddddddddddddddddddd
+ddddd7777999999999999999977111111dddddddd111dddddddd11111777ddddddddddddddddddddddddd77779999999999999999999999999999999999999999999dddddddddddddddddddddddddddd
+dddddd77799999999999999999977777dd7d11ddddddddd111dddddd77dddddddddddddddddddddddddddd777999999999999999999999999999999999999999999ddddddddddddddddddddddddddddd
+ddddddd79999999999999999999ddddd771111d111dddd11111177dddd77ddddddd77777ddddddddddddddd79999999999999999999999999999999999999999999dddddddddddddddd77777dddddddd
+ddddddd799999999999999999bddddd7711111d1111ddd711111177dddd77dddddddd7777777ddddddddddd799999999999999999b6666666667999999999999997dddddddddddddddddd7777777dddd
+dddddd7999999999999999999ddddd7711111dd11111dd77111111777777dddddddddd7777777777dddddd7999999999999999999bb666666666667999999999997ddddddddddddddddddd7777777777
+7777d799999999999999999997bddd711111d6dd1111dd997d11111ddddddddddddddddd777777777777d799999999999999999997b6666666666666799999999997dddddddddddddddddddd77777777
+7777799999999999966b7999997b66d111dd666d11111d9999dddddddddddddddddddddddd7799977777799999999999966b7999997b6666666666666699999999977ddddddddddddddddddddd779997
+999999999999999966666679999bb66ddd666666d1111d99999977dddddddddddddddddddddd7999999999999999999966666679999bb6666666666666699999999977dddddddddddddddddddddd7999
+99999999999999966666666b9997b666666666666d111d9999999777ddddddddddddddddd777799999999999999999966666666b9997b666666666666667999999999777ddddddddddddddddd7777999
+9999999999999966666666666b99bb666666666666ddd999999999777777777777777777777799999999999999999966666666666b99bb66666666666666999999999977777777777777777777779999
+99999999999996666666666666677b6666666666666697777669999977777777777777777999999999999999999996666666666666677b66666666666666977776699999777777777777777779999999
+9999999999999666666666666666666666666666667777777769999999999999999999999999999999999999999996666666666666666666666666666677777777699999999999999999999999999999
+`</field><data>{"commentRefs":[],"fieldData":{"img":null}}</data></shadow></value><next><block type="variables_set" id="4Bdphz=wadTy5!pkj(_s"><field name="VAR" id="m-Jdspcm_|,=9e^=0trn">allowed</field><value name="VALUE"><shadow type="math_number" id="hjrq`08p0[NpW0xzzP~7"><field name="NUM">0</field></shadow></value><next><block type="variables_set" id="ccSR)C{|0`;kjj/C$$dA"><field name="VAR" id="%cMA#9=0{{Dhm:;(o#k?">myMenu</field><value name="VALUE"><shadow type="math_number" id="h+Z9tl9d)]3K/v:j`j2A"><field name="NUM">0</field></shadow><block type="mini_menu_show_menu" id="|WZXAEZ84*]K[o1)2id7"><mutation xmlns="http://www.w3.org/1999/xhtml" _expanded="5" _input_init="true"></mutation><value name="item1"><shadow type="mini_menu_create_menu_item" id="`kw9mi|d@`9A*e.lVB5x"><mutation xmlns="http://www.w3.org/1999/xhtml" _expanded="0" _input_init="true"></mutation><value name="text"><shadow type="text" id="R)#MG-3eg4~{?mr*65(3"><field name="TEXT">Easy Frogging</field></shadow></value><value name="image"><shadow type="screen_image_picker" id="lS%C.hoCyx~o[nd~C2!7"><field name="img">img`
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+`</field><data>{"commentRefs":[],"fieldData":{"img":null}}</data></shadow></value><value name="disabled"><shadow type="logic_boolean" id="aTs@~a]1nb7$q3EB0.W|"><field name="BOOL">FALSE</field></shadow></value></shadow></value><value name="item2"><shadow type="mini_menu_create_menu_item" id="zq%{}r{f#Y@$d}ll}3m^"><mutation xmlns="http://www.w3.org/1999/xhtml" _expanded="0" _input_init="true"></mutation><value name="text"><shadow type="text" id="DKIF46EJ8A:81QHycNI;"><field name="TEXT">Stereo Badness</field></shadow></value><value name="image"><shadow type="screen_image_picker" id="mzRkPdpE]MpFtL_`jF2V"><field name="img">img`
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+`</field><data>{"commentRefs":[],"fieldData":{"img":null}}</data></shadow></value><value name="disabled"><shadow type="logic_boolean" id="]JSpfpt[Snuj-)WW-(1c"><field name="BOOL">FALSE</field></shadow></value></shadow></value><value name="item3"><shadow type="mini_menu_create_menu_item" id="D32/byv#T9wd+3[C!dhE"><mutation xmlns="http://www.w3.org/1999/xhtml" _expanded="0" _input_init="true"></mutation><value name="text"><shadow type="text" id="pw8r{4r[}I?QLif]5cW`"><field name="TEXT">Back On Froggy</field></shadow></value><value name="image"><shadow type="screen_image_picker" id="~t3,1g-0-r$RN][x~Ffr"><field name="img">img`
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+`</field><data>{"commentRefs":[],"fieldData":{"img":null}}</data></shadow></value><value name="disabled"><shadow type="logic_boolean" id="NmaMn!e0K=h_5z`rjMbT"><field name="BOOL">FALSE</field></shadow></value></shadow></value><value name="item4"><shadow type="mini_menu_create_menu_item" id="9P{_Zz^}_S;+5WPM-{]Q"><mutation xmlns="http://www.w3.org/1999/xhtml" _expanded="0" _input_init="true"></mutation><value name="text"><shadow type="text" id="kwl9M00J17%|!sMRSaQ?"><field name="TEXT">PolterFrog</field></shadow></value><value name="image"><shadow type="screen_image_picker" id="5-_tj/RN`o9HGU{gw*u0"><field name="img">img`
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+`</field><data>{"commentRefs":[],"fieldData":{"img":null}}</data></shadow></value><value name="disabled"><shadow type="logic_boolean" id="Hkx#Cz~(eP*cO_!e}?F="><field name="BOOL">FALSE</field></shadow></value></shadow></value><value name="item5"><shadow type="mini_menu_create_menu_item" id="mwcHq[5^PKnZK}Mc^+.["><mutation xmlns="http://www.w3.org/1999/xhtml" _expanded="0" _input_init="true"></mutation><value name="text"><shadow type="text" id=",_9Mq=WJgUL.43f{NK.)"><field name="TEXT">Can't Jump Frog</field></shadow></value><value name="image"><shadow type="screen_image_picker" id="O1lgA|h+}]`nsFG!rCMp"><field name="img">img`
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+`</field><data>{"commentRefs":[],"fieldData":{"img":null}}</data></shadow></value><value name="disabled"><shadow type="logic_boolean" id="#z*y)+vvb?L/[!--}_V,"><field name="BOOL">FALSE</field></shadow></value></shadow></value><value name="item6"><shadow type="mini_menu_create_menu_item" id="u49$[-F0{,F1x8s5pvbp"><mutation xmlns="http://www.w3.org/1999/xhtml" _expanded="0" _input_init="true"></mutation><value name="text"><shadow type="text" id="{8ofYp:Qj6zSjGL!$K|r"><field name="TEXT">FroggyDash</field></shadow></value><value name="image"><shadow type="screen_image_picker" id="[K@2Ik]Oqxhm%^AJ2XQ4"><field name="img">img`
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+`</field><data>{"commentRefs":[],"fieldData":{"img":null}}</data></shadow></value><value name="disabled"><shadow type="logic_boolean" id="(*C$MkJ[n71=pjK4-}9U"><field name="BOOL">FALSE</field></shadow></value></shadow></value><value name="item7"><shadow type="mini_menu_create_menu_item" id="NGdS~9d!=ql_n}xWl]$s"><mutation xmlns="http://www.w3.org/1999/xhtml" _expanded="0" _input_init="true"></mutation><value name="text"><shadow type="text" id="~8soQdB]BN=U)r^e6mUC"><field name="TEXT">abc</field></shadow></value><value name="image"><shadow type="screen_image_picker" id=")UiLtPnzL6)a2`HWL8oX"><field name="img">img`
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+`</field><data>{"commentRefs":[],"fieldData":{"img":null}}</data></shadow></value><value name="disabled"><shadow type="logic_boolean" id="tjbi7bf9EOHrfiXqlr4w"><field name="BOOL">FALSE</field></shadow></value></shadow></value><value name="item8"><shadow type="mini_menu_create_menu_item" id="wYd0YWbeMFLxRJV@}XER"><mutation xmlns="http://www.w3.org/1999/xhtml" _expanded="0" _input_init="true"></mutation><value name="text"><shadow type="text" id=",/E9wb9ZgOe+L6mMCgIW"><field name="TEXT">abc</field></shadow></value><value name="image"><shadow type="screen_image_picker" id="hK$SVYM2V0jh]1{YUCvQ"><field name="img">img`
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+`</field><data>{"commentRefs":[],"fieldData":{"img":null}}</data></shadow></value><value name="disabled"><shadow type="logic_boolean" id="~7qki}b8f#=yVM?eZ696"><field name="BOOL">FALSE</field></shadow></value></shadow></value><value name="item9"><shadow type="mini_menu_create_menu_item" id="%?rFSPr{eq5:1+fG0a$Z"><mutation xmlns="http://www.w3.org/1999/xhtml" _expanded="0" _input_init="true"></mutation><value name="text"><shadow type="text" id="W.Z=wV=Q(2o/5?fBUT1`"><field name="TEXT">abc</field></shadow></value><value name="image"><shadow type="screen_image_picker" id="AHIok;bNu}SL}A${#yIU"><field name="img">img`
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+`</field><data>{"commentRefs":[],"fieldData":{"img":null}}</data></shadow></value><value name="disabled"><shadow type="logic_boolean" id="E1*i%aDdasH[@)JA.w;X"><field name="BOOL">FALSE</field></shadow></value></shadow></value><value name="item10"><shadow type="mini_menu_create_menu_item" id="pkS=$yJ:W-jKvNup2MMv"><mutation xmlns="http://www.w3.org/1999/xhtml" _expanded="0" _input_init="true"></mutation><value name="text"><shadow type="text" id="LVblyChoc{bbtW)LHyTn"><field name="TEXT">abc</field></shadow></value><value name="image"><shadow type="screen_image_picker" id="QYv=Ks`?K7]g^.cw4Cca"><field name="img">img`
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+`</field><data>{"commentRefs":[],"fieldData":{"img":null}}</data></shadow></value><value name="disabled"><shadow type="logic_boolean" id="C:k9[:o*=`/d$F_9o|4%"><field name="BOOL">FALSE</field></shadow></value></shadow></value><value name="item11"><shadow type="mini_menu_create_menu_item" id="rl3k{PNF`4:_q$?4DyR{"><mutation xmlns="http://www.w3.org/1999/xhtml" _expanded="0" _input_init="true"></mutation><value name="text"><shadow type="text" id="1?lan1n/v0[[UIu#q2aS"><field name="TEXT">abc</field></shadow></value><value name="image"><shadow type="screen_image_picker" id=")iq/a]HgynXul:|WiMCq"><field name="img">img`
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+`</field><data>{"commentRefs":[],"fieldData":{"img":null}}</data></shadow></value><value name="disabled"><shadow type="logic_boolean" id=",a:]ODor@?PzFBb=mS]!"><field name="BOOL">FALSE</field></shadow></value></shadow></value><value name="item12"><shadow type="mini_menu_create_menu_item" id="[^|soaqGa.D+jcGV{/EB"><mutation xmlns="http://www.w3.org/1999/xhtml" _expanded="0" _input_init="true"></mutation><value name="text"><shadow type="text" id="HvrRinACSkzkr+v/$G|-"><field name="TEXT">abc</field></shadow></value><value name="image"><shadow type="screen_image_picker" id="G]a/e9A+I*cCLI*vZkz2"><field name="img">img`
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+`</field><data>{"commentRefs":[],"fieldData":{"img":null}}</data></shadow></value><value name="disabled"><shadow type="logic_boolean" id="*/jl#ecJ[NgP1Vn#X|4,"><field name="BOOL">FALSE</field></shadow></value></shadow></value></block></value><next><block type="mini_menu_on_button_pressed_new" id="{c6DIJ_KQoAi2M+}JZFN"><field name="button">miniMenu.Button.A</field><value name="menu"><block type="variables_get" id="|vm/RZIF9lq{)P1q*7f-"><field name="VAR" id="%cMA#9=0{{Dhm:;(o#k?">myMenu</field></block></value><value name="HANDLER_DRAG_PARAM_selection"><block type="argument_reporter_string" id="xz3SyJn@@!U_{GtCEP{|" deletable="false"><mutation localizationname="miniMenu.onButtonPressed|handlerParam|selection"></mutation><field name="VALUE">selection</field></block></value><value name="HANDLER_DRAG_PARAM_selectedIndex"><block type="argument_reporter_number" id="9k~q?G+CeSCvor0PgwAr" deletable="false"><mutation localizationname="miniMenu.onButtonPressed|handlerParam|selectedIndex"></mutation><field name="VALUE">selectedIndex</field></block></value><statement name="HANDLER"><block type="mini_menu_sprite_close_menu_new" id=":hfR1YB:=~#iVSuF]|@w"><value name="menu"><block type="variables_get" id="1n0k$-5-l7PC?,-;OWk!"><field name="VAR" id="%cMA#9=0{{Dhm:;(o#k?">myMenu</field></block></value><next><block type="controls_if" id="!Xd%n-HzoCW$7B{gG/GR"><mutation elseif="1" else="1"></mutation><value name="IF0"><shadow type="logic_boolean" id="(unD~taDXYr|n|;-q+j4"><field name="BOOL">TRUE</field></shadow><block type="logic_compare" id="c/BRi{#K}kdfFIxKcAlF"><field name="OP">EQ</field><value name="A"><shadow type="math_number" id="p*NgyI+8U{IdRdfwe8C0"><field name="NUM">0</field></shadow><block type="argument_reporter_number" id="GE49hRG(U$Elf1Q4,jP4"><mutation localizationname="miniMenu.onButtonPressed|handlerParam|selectedIndex"></mutation><field name="VALUE">selectedIndex</field></block></value><value name="B"><shadow type="math_number" id="4X?RVBRli!c$U[Gx.!E,"><field name="NUM">0</field></shadow></value></block></value><statement name="DO0"><block type="music_playable_play" id="fiwd#u;eObZ$~*BsErCe"><field name="playbackMode">music.PlaybackMode.LoopingInBackground</field><value name="toPlay"><shadow type="music_song_field_editor" id="cduxr-Gcc3edlE~$HkrK"><field name="song">hex`0078000408090800001c00010a006400f4016400000400000000000000000000000000050000040e00600064000224297000740002222903001c0001dc00690000045e01000400000000000000000000056400010400030e00fc0000010222270001040102222704001c00100500640000041e000004000000000000000000000000000a0400046d0078007c0001247c008000012780008400012484008800012788008c0001248c009000012790009400012594009800012998009c0001259c00a0000129a000a4000125a400a8000129a800ac000125ac00b0000124b000b4000122b400b8000120b800bc00011ebc00c00002191d05001c000f0a006400f4010a0000040000000000000000000000000000000002140060006400012968006c0002202a7000740002242706001c00010a006400f4016400000400000000000000000000000000000000021c00e000e400022225f000f400022227f400f800022425f800fc0002222707001c00020a006400f4016400000400000000000000000000000000000000033e0020002400012924002800012728002c0001252c003000012430003400012234003800012038003c00011e3c004000011df800fc00022227fc00000102222708001c000e050046006603320000040a002d00000064001400013200020100021c00e000e400022027e800ec00021e2af000f400022227f400f80002242509010e02026400000403780000040a000301000000640001c80000040100000000640001640000040100000000fa0004af00000401c80000040a00019600000414000501006400140005010000002c0104dc00000401fa0000040a0001c8000004140005d0076400140005d0070000c800029001f40105c201f4010a0005900114001400039001000005c201f4010500058403050032000584030000fa00049001000005c201f4010500058403c80032000584030500640005840300009001049001000005c201f4010500058403c80064000584030500c8000584030000f40105ac0d000404a00f00000a0004ac0d2003010004a00f0000280004ac0d9001010004a00f0000280002d00700040408070f0064000408070000c80003c800c8000e7d00c80019000e64000f0032000e78000000fa00032c01c8000ee100c80019000ec8000f0032000edc000000fa0003f401c8000ea901c80019000e90010f0032000ea4010000fa0001c8000004014b000000c800012c01000401c8000000c8000190010004012c010000c80002c800000404c8000f0064000496000000c80002c2010004045e010f006400042c010000640002c409000404c4096400960004f6090000f40102b80b000404b80b64002c0104f40b0000f401022003000004200300040a000420030000ea01029001000004900100040a000490010000900102d007000410d0076400960010d0070000c80090000000010001060400050001060800090001060c000d0001061000110001061400150001061800190001061c001d0001064000410001064400450001064800490001064c004d0001065000510001065400550001065800590001065c005d000106c000c1000106c400c5000106c800c9000106cc00cd000106d000d1000106d400d5000106d800d9000106dc00dd000106`</field><data>{"commentRefs":[],"fieldData":{"song":null}}</data></shadow></value><next><block type="game_dialog_set_frame" id="xISt:sZp_fD*A8alkRYA"><value name="frame"><shadow type="dialog_image_picker" id="|tX_pR6SFr+dcn.25wR^"><field name="img">img`
+..................................................................
+.....888..888........................................888..888.....
+...68777887778.66666.........6666666.........666666.87778877786...
+..68777777777786999666.....66699999666.....666999968777777777786..
+..687887777887899999966...6699999999966...6699999998788777788786..
+..66788777788769999999666669999999999966666999999996788777788766..
+..67777777777776999999999999999999999999999999999967777777777776..
+..633777777773366999999999999999999999999999999996633777777773366.
+.6733776666773376999999999999999999999999999999996733776666773376.
+.677776dddd67777699999999999999999999999999999999677776dddd677776.
+.6d666dddddd666d6999999999999999999999999999999996d666dddddd666d6.
+.6dddddddddddddd6999999999999999999999999999999996dddddddddddddd6.
+..6dddddddddddd699999999999999999999999999999999996dddddddddddd6..
+...666666666666999999999999999999999999999999999999666666666666...
+...699999999999999999999999999999999999999999999999999999999996...
+..66999999999999999999999999999999999999999999999999999999999966..
+..69999999999999999999999999999999999999999999999999999999999996..
+..69999999999999999999999999999999999999999999999999999999999996..
+..69999999999999999999999999999999999999999999999999999999999996..
+..69999999999999999999999999999999999999999999999999999999999966..
+..6699999999999999999999999999999999999999999999999999999999996...
+...699999999999999999999999999999999999999999999999999999999966...
+...66999999999999999999999999999999999999999999999999999999966....
+....669999999999999999999999999999999999999999999999999999996.....
+.....69999999999999999999999999999999999999999999999999999996.....
+.....69999999999999999999999999999999999999999999999999999996.....
+.....699999999999999999999999999999999999999999999999999999966....
+....66999999999999999999999999999999999999999999999999999999966...
+...669999999999999999999999999999999999999999999999999999999996...
+...6999999999999999999999999999999999999999999999999999999999966..
+..66999999999999999999999999999999999999999999999999999999999996..
+..69999999999999999999999999999999999999999999999999999999999996..
+..69999999999999999999999999999999999999999999999999999999999996..
+..69999999999999999999999999999999999999999999999999999999999996..
+..69999999999999999999999999999999999999999999999999999999999996..
+..69999999999999999999999999999999999999999999999999999999999966..
+..6699999999999999999999999999999999999999999999999999999999996...
+...699999999999999999999999999999999999999999999999999999999966...
+...66999999999999999999999999999999999999999999999999999999966....
+....669999999999999999999999999999999999999999999999999999996.....
+.....69999999999999999999999999999999999999999999999999999996.....
+.....69999999999999999999999999999999999999999999999999999996.....
+.....699999999999999999999999999999999999999999999999999999966....
+....66999999999999999999999999999999999999999999999999999999966...
+...669999999999999999999999999999999999999999999999999999999996...
+...6999999999999999999999999999999999999999999999999999999999966..
+..66999999999999999999999999999999999999999999999999999999999996..
+..69999999999999999999999999999999999999999999999999999999999996..
+..69999999999999999999999999999999999999999999999999999999999996..
+..69999999999999999999999999999999999999999999999999999999999996..
+..66999999999999999999999999999999999999999999999999999999999966..
+...699999999999999999999999999999999999999999999999999999999996...
+...668889988899999999999999999999999999999999999999998889988866...
+....8777887778999999999999999999999999999999999999998777887778....
+...877777777778999999999999999999999999999999999999877777777778...
+...878877778878999999999999999999999999999999999999878877778878...
+...678877778876999999999999999999999999999999999999678877778876...
+..67777777777776999999999999999999999999999999999967777777777776..
+..633777777773366999999999999999999999999999999996633777777773366.
+.6733776666773376999999999999999999999999999999996733776666773376.
+.677776dddd67777699999966666999999999996666699999677776dddd677776.
+.6d666dddddd666d69999966...6699999999966...6699996d666dddddd666d6.
+.6dddddddddddddd6999666.....66699999666.....666996dddddddddddddd6.
+..6dddddddddddd666666.........6666666.........66666dddddddddddd6..
+...666666666666....................................666666666666...
+..................................................................
+`</field><data>{"commentRefs":[],"fieldData":{"img":null}}</data></shadow></value><next><block type="gamesetbackgroundimage" id="P!A%oh(.nnt||!%Cp|4#"><value name="img"><shadow type="background_image_picker" id="U;cz=1TU*80;cD6M)|z-"><field name="img">img`
+9999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999
+9999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999
+9999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999
+9999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999
+9999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999
+9999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999
+9999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999
+9999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999
+9999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999
+9999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999
+9999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999
+9999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999
+9999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999
+9999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999
+9999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999
+9999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999
+9999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999
+9999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999
+9999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999
+9999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999
+9999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999
+9999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999
+9999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999
+9999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999
+9999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999
+9999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999
+9999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999
+9999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999
+9999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999
+9999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999
+9999999999999999999999999999999999999999999111111999999999999999999999999999999999999999999999999999999999999999999999999999999999999111119999999999999999999999
+9999999999999999999999999999999999999999911111111999999999999999999999999999999999999999999999999999999999999999999999999999999999911111119999999999999999999999
+9999999999999999999999999999999999999911111111111999999999999999999999999999999999999999999999999999999999999999999999999999999991111111119999999999999999999999
+9999999999999999999999999999999999991111111111111999999999999999999999999999999999999999999999999999999999999999999999999999999911111111119999999999999999999999
+9999999999999999999999999999999999111111111111111999999999999999999991111199999999999999999999999999999999999999999999999999999911111111119999999999999999111119
+9999999999999999999999999999999111111111111111199999999999111111111191111119999999999999999999999999999999999999999999999999999911111111199991111199999999111119
+9999999999999999999999999999911111111111111119999999999999111111111111111119999999999999999999999999999999999999999999999999111111111119999991111199999999111119
+9999999999999999999999999991111111111111119999999999999999111111111111111111999999999999999991111119999999999999999999999999111111111999999991111119999991111119
+9999999999999999999999999991111111111111999999999999999999111111111111111111199999999999991111111119999999999999999999999999111119999999999991111111999991111119
+9999999999999999999999999991111111111199999999999999999999111111111111111111119999999991111111111119999999999999999999999999111119999999999991111111999911111119
+9999999999999999999999111111111111199999999999999999999999999111111111111111119999999111111111111119999999999999999999999999111119999999999991111111199911111119
+9999999999999999999999111111111119999999999999999999999999999111119999911111111999999111111111111119999999999999999999999999111119999999999999111111199911111199
+9999999999999999999999111119999999999999999999999999999999999111119999991111111199999111111111111999999999999999999999999999111119999999999999911111119111111199
+9999999999999999999999111119999999999999999999999999999999999111119999999111111119999111111111999999999999999999999999999999111119999999999999911111119111111999
+9999999999999999999999111119999999999999999999999999999999999111119999999111111111999111111111999999999999999999999999999999111119999999999999991111111111111999
+9999999999999999999999111119999999999999999999999999999999999111119999999911111111999999111111999999999999999999999999999999111119999999999999991111111111111999
+9999999999999999999999111119999999999999999999999999999999999111119999999991111111199999111111199999999999999999999999999999111111199999999999999111111111119999
+9999999999999999999999111119999999999999999999999999999999999111119999999999111111119999111111119999999999999999999999999999111111111999999999999111111111119999
+9999999999999999999999111119999999999999999999999999999999999111119999999999911111119999111111119999999999999999999999999999111111111199999999999911111111199999
+9999999999999999999999111119999999999999999999999999999999999111119999999999911111119999111111111111999999999999999999999999111111111119999999999991111111199999
+9999999999999999999999111119999999999999999999999999999999999111119999999999991111119999111111111111119999999999999999999999111111111111199999999991111111199999
+9999999999999999999999111111111111111111111111111111111199999111119999999999999111119999111111111111111119999999999999999999111111111111119999999999111111999999
+9999999999999999999999111111111111111111111111111111111199999111119999999999991111119999111111111111111111119999999999999999111111111111119999999999911111999999
+9999999999999999999999111111111111111111111111111111111199999111119999999999911111119999911111111111111111111199999999999999111119111111119999999999911111999999
+9999999999999999999999111111111111111111111111111111111199999111119999999999111111119999991111111111111111111111999999999999111119911111111199999999911111999999
+9999999999999999999999111111111111111111111111111111111199999111119999999999111111119999991111111111111111111111999999999999111119999111111199999999911111999999
+9999999999999999999999111119999999999999999999999999999999999111119999999991111111199999999111111199911111111111999999999999111119911111111199999999911111999999
+9999999999999999999999111119999999999999999999999999999999999111119999999911111111999999999111111119999911111111999999999999111111111111111199999999911111999999
+9999999999999999999999111119999999999999999999999999999999999111119999999111111119999999999911111119999911111111999999999999111111111111111199999999911111999999
+9999999999999999999999111119999999999999999999999999999999999111111111191111111119999999999991111111991111111119999999999999111111111111111999999999911111199999
+9999999999999999999999111119999999999999999999999999999999999111111111111111111199999999999991111111111111111119999999999999111111111111199999999999911111199999
+9999999999999999999999111119999999999999999999999999999999999111111111111111111999999999999999111111111111111119999999999991111111111119999999999999911111199999
+9999999999999999999999111119999999999999999999999999999999999111111111111111119999999999999999111111111111111199999999999991111111111999999999999999911111199999
+9999999999999999999999111119999999999999999999999999999999999111111111111111199999999999999999911111111111119999999999999991111111199999999999999999991111199999
+9999999999999999999999111119999999999999999999999999999999999999999111111119999999999999999999991111111111999999999999999991111119999999999999999999999999999999
+9999999999999999999999111119999999999999999999999999999999999999999999999999999999999999999999991111111199999999999999999991111199999999999999999999999999999999
+9999999999999999999991111119999999999999999999999999999999999999999999999999999999999999999999999111119999999999999999999999999999999999999999999999999999999999
+9999999999999999999991111119999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999
+9999999999999999999991111119999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999
+9999999999999999999991111119999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999
+9999999999999999999991111111999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999
+9999999999999999999999911111999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999
+9999999999999999999999911111999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999
+9999999999999999999999911111999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999
+9999999999999999999999911111999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999
+9999999999999999999999911111999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999
+9999999999999999999999911111999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999
+9999999999999999999991111111999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999
+9999999999999999999991111111199999999999999999999999999999999911111999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999
+9999999999999999999991111111111999999999999999999999999999999111111999999999999999999999999999999999999999911111999999999999999999999999999999999999999999999999
+9999999999999999999991111111111111999999999999999999999999999111111999999999999999999999999999999999999991111111999999999999999999999999999999999999999999999999
+9999999999999999999991111111111111119999999999999999999999999111111999999999999999999999999999999999999111111111999999999999999999999999999999999999999999999999
+9999999999999999999999911111111111111199999999999999999999999111111999999999999999999999999999999999911111111111999999999111119999999991111199999999999999999999
+9999999999999999999999911111111111111111199999999999999999999111119999999999999999999999999999999991111111111111999999999111119999999991111199999999999999999999
+9999999999999999999999911111111111111111111999999999999999991111119999999999999999999999999999999111111111111119999999999111119999999991111199999999999999999999
+9999999999999999999999911111191111111111111111911111999999991111119991111199999999999999999999911111111111111999999999999111119999999991111199999999999999999999
+9999999999999999999999911111199911111111111111111111999999991111119991111199999999999999999991111111111111199999999999999111119999999991111199999999999999999999
+9999999999999999999999911111199999111111111111111111999999991111119991111119999999999999999111111111111119999999999999999111119999999991111199999999999999999999
+9999999999999999999999911111199999999111111111111111999999991111199991111111999999999999911111111111111999999999999999999111119999999991111199999999999999999999
+9999999999999999999999991111199999999991111111111111999999911111199991111111999999999999111111111111199999999999999999999111119999999991111199999999999999999999
+9999999999999999999999991111199999999999991111111111999999911111199991111111199999999999111111111119999999999999999999111111111111111111111199999999999999999999
+9999999999999999999999991111199999999999999911111111999999911111111111111111199999999999111111111199999999999999999999111111111111111111111111111111111999999999
+9999999999999999999999991111199999999999999911111111999999911111111111111111119999999999111111111119999999999999999999111111111111111111111111111111111999999999
+9999999999999999999999991111199999999999999111111199999999111111111111111111111199999999111111111111199999999999999999111111111111111111111111111111111999999999
+9999999999999999999999991111199999999999999111111199999999111111111111111111111199999999999111111111119999999999999999111111111111111111111111111111111999999999
+9999999999999999999999991111199999999999991111111999999999111111111111111111111199999999999911111111111199999999999999999111119999999111111111111111111999999999
+9999999999999999999999991111199999999999911111111999999999111111991111111111111119999999999999111111111119999999999999999111119999999911111999999999999999999999
+9999999999999999999999991111199999999999111111119999999999111119999999991111111119999999999999911111111111199999999999999111119999999111111999999999999999999999
+9999999999999999999999991111199999999999111111119999999991111119999999999911111111999999999999999111111111119999999999999111119999999111111999999999999999999999
+9999999999999999999999991111119999999991111111119999999991111119999999999991111111999999999999999911111111111199999999999111119999999111111999999999999999999999
+9999999999999999999999991111119999999911111111199999999991111119999999999999111111199999999999999999111111111119999999999111119999999111111999999999999999999999
+9999999999999999999999991111119999999111111111199999999991111119999999999999111111119999999999999991111111111119999999999111119999999111119999999999999999999999
+9999999999999999999999991111119999991111111119999999999991111199999999999999911111119999999999999111111111111119999999999111119999999111119999999999999999999999
+9999999999999999999999999111119999911111111199999999999991111199999999999999911111111999999999991111111111111119999999999111119999999111119999999999999999999999
+9999999999999999999999999111119999911111111999999999999991111199999999999999991111111999999999111111111111111119999999999111119999999111119999999999999999999999
+9999999999999999999999999111119999111111119999999999999991111199999999999999999111111999999911111111111119999999999999999111119999991111119999999999999999999999
+9999999999999999999999999111119991111111199999999999999991111199999999999999999111111999991111111111111999999999999999999111119999991111119999999999999999999999
+9999999999999999999999999111119911111111999999999999999999999999999999999999999911111999911111111111199999999999999999999999999999991111119999999999999999999999
+9999999999999999999999999111119111111111999999999999999999999999999999999999999999999999911111111111999999999999999999999999999999991111119999999999999999999999
+9999999999999999999999999111111111111119999999999999999999999999999999999999999999999999911111111199999999999999999999999999999999991111199999999999999999999999
+9999999999999999999999999111111111111199999999999999999999999999999999999999999999999999911111119999999999999999999999999999999999999999999999999999999999999999
+9999999999999999999999999111111111111999999999999999999999999999999999999999999999999999911111999999999999999999999999999999999999999999999999999999999999999999
+9999999999999999999999999111111111119999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999
+9999999999999999999999999111111111199999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999
+9999999999999999999999999111111111199999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999
+9999999999999999999999999111111111999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999
+9999999999999999999999999111111119999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999
+9999999999999999999999999111111199999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999
+9999999999999999999999999911111999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999
+9999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999
+`</field><data>{"commentRefs":[],"fieldData":{"img":null}}</data></shadow></value><next><block type="set_current_tilemap" id="-.0#^W[u._93TXcvjrVs"><value name="tilemap"><shadow type="tiles_tilemap_editor" id="XmFgvQ*W=|Y-5#JmQr71"><field name="tilemap">tilemap`level1`</field><data>{"commentRefs":[],"fieldData":{"tilemap":"level1"}}</data></shadow></value><next><block type="variables_set" id="ZXajSd#2s,+*!^ZxO5V6"><field name="VAR" id="eF}GCR^+JMY5{2ovm1Az">mySprite</field><value name="VALUE"><shadow type="math_number" id="q4CP/8Hy~[0n-^IKIn*X"><field name="NUM">0</field></shadow><block type="spritescreate" id="@I.+by@uH|%R~BF0e_:9"><value name="img"><shadow type="screen_image_picker" id="NyVF+w``[1}-N~{F%2%r"><field name="img">img`
+..6666......6666..
+..6116......6116..
+.66f166666666f166.
+666116666666611666
+666666666666666666
+666666666666666666
+666666666666666666
+666666666666666666
+666666666666666666
+666666666666666666
+666ffffffffffff666
+666666666666666666
+666666666666666666
+666666666666666666
+666666666666666666
+666666666666666666
+.6666666666666666.
+..66666666666666..
+`</field><data>{"commentRefs":[],"fieldData":{"img":null}}</data></shadow></value><value name="kind"><shadow type="spritekind" id="q[B]+kAJsE4JvgmKPAVf"><field name="MEMBER">Player</field></shadow></value></block></value><next><block type="Sprite_blockCombine_set" id="PkS_6uWu3^RT=@JD}6I}"><field name="property">Sprite.ay@set</field><value name="mySprite"><block type="variables_get" id="k3er+gOh)n#dJ8soMR5@"><field name="VAR" id="eF}GCR^+JMY5{2ovm1Az">mySprite</field></block></value><value name="value"><shadow type="math_number" id="j/7tD~(ly~S=U9xETku8"><field name="NUM">500</field></shadow></value><next><block type="camerafollow" id="uhC|?2J$~QPGfV$1s~BC"><value name="sprite"><block type="variables_get" id="`BUy`*UspqADynxDD1=;"><field name="VAR" id="eF}GCR^+JMY5{2ovm1Az">mySprite</field></block></value><next><block type="Sprite_blockCombine_set" id="MrW@5vX!H;J=|ZkP`F.d"><field name="property">Sprite.vx@set</field><value name="mySprite"><block type="variables_get" id="5(!Z_#VmEA3tV+p6|H6B"><field name="VAR" id="eF}GCR^+JMY5{2ovm1Az">mySprite</field></block></value><value name="value"><shadow type="math_number" id="xe#sW(-S1$l(]87{I(Tj"><field name="NUM">100</field></shadow></value><next><block type="mapplaceontile" id="b9y{Ay+=CeqZZeH8[p5:"><value name="sprite"><block type="variables_get" id="W.U;3mh:FaBd/91+|:~{"><field name="VAR" id="eF}GCR^+JMY5{2ovm1Az">mySprite</field></block></value><value name="loc"><shadow type="mapgettile" id="w@psn2G#u)=.C;f.D|v6"><value name="col"><shadow type="math_number" id="q[?bk]I-s$iBu7-r.e)g"><field name="NUM">0</field></shadow></value><value name="row"><shadow type="math_number" id="6fEBk(*ft)fs5J58$K*i"><field name="NUM">12</field></shadow></value></shadow></value><next><block type="pxt_controls_for_of" id="fF?a71~3K!X#jVQx+H/z"><value name="VAR"><block type="variables_get_reporter" id="0y.I-f28+9vo4f%DK:3]" deletable="false"><field name="VAR" id=")jJK5lo.Qyl7DP16o#}a">value</field></block></value><value name="LIST"><block type="mapgettilestype" id="e8EVSV=FnA1k5v]LS(De"><value name="tile"><shadow type="tileset_tile_picker" id=",gnhnB]edGXda(`JbD(S"><field name="tile">assets.tile`myTile3`</field></shadow></value></block></value><statement name="DO"><block type="variables_set" id="_hPF`0MGHHe20?_+Qcg,"><field name="VAR" id="W/D{)8~m{@`/p]_ltJfU">mySprite2</field><value name="VALUE"><shadow type="math_number" id="$W%[RR{gPl(]?Qtt}K2="><field name="NUM">0</field></shadow><block type="spritescreate" id="~Sml=dnmD87VI%^d]/x}"><value name="img"><shadow type="screen_image_picker" id="Zx2DeOkGX]g]N[eqmf@e"><field name="img">img`
+. . . . . . . f . . . . . . . . 
+. . . . . . f f . . . . . . . . 
+. . . . . . f 5 f . . . . . . . 
+. . . . . f 5 5 f . . . . . . . 
+. . . . . f 5 5 5 f . . . . . . 
+. . . . f 5 5 5 5 f . . . . . . 
+. . . . f 5 5 5 5 5 f . . . . . 
+. . . f 5 5 5 5 5 5 f . . . . . 
+. . . f 5 5 5 5 5 5 5 f . . . . 
+. . . f 5 5 5 5 5 5 5 5 f . . . 
+. . f 5 5 5 5 5 5 5 5 5 f . . . 
+. . f 5 5 5 5 5 5 5 5 5 5 f . . 
+. f 5 5 5 5 5 5 5 5 5 5 5 f . . 
+. f 5 5 5 5 5 5 5 5 5 5 5 5 f . 
+f 5 5 5 5 5 5 5 5 5 5 5 5 5 f . 
+f f f f f f f f f f f f f f f f 
+`</field><data>{"commentRefs":[],"fieldData":{"img":null}}</data></shadow></value><value name="kind"><shadow type="spritekind" id="^9mW$zIkThSUeK#oc[`a"><field name="MEMBER">Enemy</field></shadow></value></block></value><next><block type="mapplaceontile" id="2l*T*}=WzU~}:Ap,^qo,"><value name="sprite"><block type="variables_get" id="h^Oy#d{Du_y%mC;H?Frb"><field name="VAR" id="W/D{)8~m{@`/p]_ltJfU">mySprite2</field></block></value><value name="loc"><shadow type="mapgettile" id="3DtE!;v5$$@ggP7yVY=)"><value name="col"><shadow type="math_number" id="KRK/Kbw-p(_FfRmji`jH"><field name="NUM">0</field></shadow></value><value name="row"><shadow type="math_number" id="Pi@_cH!(Y1CR13?4%]dc"><field name="NUM">0</field></shadow></value></shadow><block type="variables_get_reporter" id="Lx!yD~{e9VYtj]]]q2},"><field name="VAR" id=")jJK5lo.Qyl7DP16o#}a">value</field></block></value><next><block type="mapsettileat" id="2pYu%?hQC+9T202Gq4P."><value name="tile"><shadow type="tileset_tile_picker" id="zsDD{1$KbeaO*4X*Sgq8"><field name="tile">assets.tile`myTile2`</field></shadow></value><value name="loc"><shadow type="mapgettile" id="XN,6vMez8Z~}9=SS:)]W"><value name="col"><shadow type="math_number" id=":yexBr/}.VwsU-yT8ikW"><field name="NUM">0</field></shadow></value><value name="row"><shadow type="math_number" id=";~,:#V|u/IX%KPJZ]Z!M"><field name="NUM">0</field></shadow></value></shadow><block type="variables_get_reporter" id="5/[Mg0B.@iI0B5E3Ox!_"><field name="VAR" id=")jJK5lo.Qyl7DP16o#}a">value</field></block></value><next><block type="variables_change" id="w8_@`S;?[B8|4%GuckZl"><field name="VAR" id="m-Jdspcm_|,=9e^=0trn">allowed</field><value name="VALUE"><shadow type="math_number" id="8xth0nJVHHHQh3),u,g7"><field name="NUM">1</field></shadow></value></block></next></block></next></block></next></block></statement></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></statement><value name="IF1"><shadow type="logic_boolean" id="_WuxMUk/CHh-.M,q|%`."><field name="BOOL">FALSE</field></shadow><block type="logic_compare" id="ZqUCpb97VgsNI#5c9bT."><field name="OP">EQ</field><value name="A"><shadow type="math_number" id="N)`~o;R+}d_5v}vxdhCT"><field name="NUM">0</field></shadow><block type="argument_reporter_number" id="tLO=1?i~H9|}Jhj$jU~@"><mutation localizationname="miniMenu.onButtonPressed|handlerParam|selectedIndex"></mutation><field name="VALUE">selectedIndex</field></block></value><value name="B"><shadow type="math_number" id="^6$.m]^9JEuU}XcSg@W3"><field name="NUM">1</field></shadow></value></block></value><statement name="DO1"><block type="music_playable_play" id="$u3%4+I~e+4})+.]}IVo"><field name="playbackMode">music.PlaybackMode.LoopingInBackground</field><value name="toPlay"><shadow type="music_song_field_editor" id=":GdT1;_}v8kR^vJU%{{I"><field name="song">hex`0078000408060703001c0001dc00690000045e01000400000000000000000000056400010400031a0004000800021d200c001000021d2c1400180001201c002000011e04001c00100500640000041e000004000000000000000000000000000a040004440014001800012720002400012a28002c00012540004100011b42004300012444004500011b46004700012548004900021b254d004e00011b4e004f00012554005f00021b2505001c000f0a006400f4010a0000040000000000000000000000000000000002130000000400012704000800012508000c0002202406001c00010a006400f40164000004000000000000000000000000000000000220000000040001270400080002292a08000c000224292c002f00012030004000012007001c00020a006400f40164000004000000000000000000000000000000000321000c001000041e20242714001800012a18001c00011d20002400011e24002800012408001c000e050046006603320000040a002d0000006400140001320002010002620010001400012414001800012418001c0001271c002000012220002400012746004700011448004900010d49004a0001114c004d00010a4e004f00020c1254005500010c55005600010d5800590002111259005a00010a5a005b00010a5b005c00011109010e02026400000403780000040a000301000000640001c80000040100000000640001640000040100000000fa0004af00000401c80000040a00019600000414000501006400140005010000002c0104dc00000401fa0000040a0001c8000004140005d0076400140005d0070000c800029001f40105c201f4010a0005900114001400039001000005c201f4010500058403050032000584030000fa00049001000005c201f4010500058403c80032000584030500640005840300009001049001000005c201f4010500058403c80064000584030500c8000584030000f40105ac0d000404a00f00000a0004ac0d2003010004a00f0000280004ac0d9001010004a00f0000280002d00700040408070f0064000408070000c80003c800c8000e7d00c80019000e64000f0032000e78000000fa00032c01c8000ee100c80019000ec8000f0032000edc000000fa0003f401c8000ea901c80019000e90010f0032000ea4010000fa0001c8000004014b000000c800012c01000401c8000000c8000190010004012c010000c80002c800000404c8000f0064000496000000c80002c2010004045e010f006400042c010000640002c409000404c4096400960004f6090000f40102b80b000404b80b64002c0104f40b0000f401022003000004200300040a000420030000ea01029001000004900100040a000490010000900102d007000410d0076400960010d0070000c80025001000110001061400150001061800190001061c001d00010620002100010624002500020406`</field><data>{"commentRefs":[],"fieldData":{"song":null}}</data></shadow></value><next><block type="game_dialog_set_frame" id="?bJxB(vVn#pI`mO6~GmA"><value name="frame"><shadow type="dialog_image_picker" id="V.P[qr8nF3/}Amm%(.c|"><field name="img">img`
+..................................................................
+.....888..888........................................888..888.....
+...68777887778.66666.........6666666.........666666.87778877786...
+..68777777777786999666.....66699999666.....666999968777777777786..
+..687887777887899999966...6699999999966...6699999998788777788786..
+..66788777788769999999666669999999999966666999999996788777788766..
+..67777777777776999999999999999999999999999999999967777777777776..
+..633777777773366999999999999999999999999999999996633777777773366.
+.6733776666773376999999999999999999999999999999996733776666773376.
+.677776dddd67777699999999999999999999999999999999677776dddd677776.
+.6d666dddddd666d6999999999999999999999999999999996d666dddddd666d6.
+.6dddddddddddddd6999999999999999999999999999999996dddddddddddddd6.
+..6dddddddddddd699999999999999999999999999999999996dddddddddddd6..
+...666666666666999999999999999999999999999999999999666666666666...
+...699999999999999999999999999999999999999999999999999999999996...
+..66999999999999999999999999999999999999999999999999999999999966..
+..69999999999999999999999999999999999999999999999999999999999996..
+..69999999999999999999999999999999999999999999999999999999999996..
+..69999999999999999999999999999999999999999999999999999999999996..
+..69999999999999999999999999999999999999999999999999999999999966..
+..6699999999999999999999999999999999999999999999999999999999996...
+...699999999999999999999999999999999999999999999999999999999966...
+...66999999999999999999999999999999999999999999999999999999966....
+....669999999999999999999999999999999999999999999999999999996.....
+.....69999999999999999999999999999999999999999999999999999996.....
+.....69999999999999999999999999999999999999999999999999999996.....
+.....699999999999999999999999999999999999999999999999999999966....
+....66999999999999999999999999999999999999999999999999999999966...
+...669999999999999999999999999999999999999999999999999999999996...
+...6999999999999999999999999999999999999999999999999999999999966..
+..66999999999999999999999999999999999999999999999999999999999996..
+..69999999999999999999999999999999999999999999999999999999999996..
+..69999999999999999999999999999999999999999999999999999999999996..
+..69999999999999999999999999999999999999999999999999999999999996..
+..69999999999999999999999999999999999999999999999999999999999996..
+..69999999999999999999999999999999999999999999999999999999999966..
+..6699999999999999999999999999999999999999999999999999999999996...
+...699999999999999999999999999999999999999999999999999999999966...
+...66999999999999999999999999999999999999999999999999999999966....
+....669999999999999999999999999999999999999999999999999999996.....
+.....69999999999999999999999999999999999999999999999999999996.....
+.....69999999999999999999999999999999999999999999999999999996.....
+.....699999999999999999999999999999999999999999999999999999966....
+....66999999999999999999999999999999999999999999999999999999966...
+...669999999999999999999999999999999999999999999999999999999996...
+...6999999999999999999999999999999999999999999999999999999999966..
+..66999999999999999999999999999999999999999999999999999999999996..
+..69999999999999999999999999999999999999999999999999999999999996..
+..69999999999999999999999999999999999999999999999999999999999996..
+..69999999999999999999999999999999999999999999999999999999999996..
+..66999999999999999999999999999999999999999999999999999999999966..
+...699999999999999999999999999999999999999999999999999999999996...
+...668889988899999999999999999999999999999999999999998889988866...
+....8777887778999999999999999999999999999999999999998777887778....
+...877777777778999999999999999999999999999999999999877777777778...
+...878877778878999999999999999999999999999999999999878877778878...
+...678877778876999999999999999999999999999999999999678877778876...
+..67777777777776999999999999999999999999999999999967777777777776..
+..633777777773366999999999999999999999999999999996633777777773366.
+.6733776666773376999999999999999999999999999999996733776666773376.
+.677776dddd67777699999966666999999999996666699999677776dddd677776.
+.6d666dddddd666d69999966...6699999999966...6699996d666dddddd666d6.
+.6dddddddddddddd6999666.....66699999666.....666996dddddddddddddd6.
+..6dddddddddddd666666.........6666666.........66666dddddddddddd6..
+...666666666666....................................666666666666...
+..................................................................
+`</field><data>{"commentRefs":[],"fieldData":{"img":null}}</data></shadow></value><next><block type="gamesetbackgroundimage" id="q$Dg@-zV7/JP0l5ri61T"><value name="img"><shadow type="background_image_picker" id="Ob;dp@(epQU/}J`a:p[["><field name="img">img`
+9999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999
+9999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999
+9999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999
+9999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999
+9999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999
+9999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999
+9999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999
+9999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999
+9999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999
+9999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999
+9999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999
+9999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999
+9999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999
+9999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999
+9999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999
+9999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999
+9999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999
+9999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999
+9999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999
+9999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999
+9999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999
+9999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999
+9999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999
+9999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999
+9999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999
+9999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999
+9999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999
+9999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999
+9999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999
+9999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999
+9999999999999999999999999999999999999999999111111999999999999999999999999999999999999999999999999999999999999999999999999999999999999111119999999999999999999999
+9999999999999999999999999999999999999999911111111999999999999999999999999999999999999999999999999999999999999999999999999999999999911111119999999999999999999999
+9999999999999999999999999999999999999911111111111999999999999999999999999999999999999999999999999999999999999999999999999999999991111111119999999999999999999999
+9999999999999999999999999999999999991111111111111999999999999999999999999999999999999999999999999999999999999999999999999999999911111111119999999999999999999999
+9999999999999999999999999999999999111111111111111999999999999999999991111199999999999999999999999999999999999999999999999999999911111111119999999999999999111119
+9999999999999999999999999999999111111111111111199999999999111111111191111119999999999999999999999999999999999999999999999999999911111111199991111199999999111119
+9999999999999999999999999999911111111111111119999999999999111111111111111119999999999999999999999999999999999999999999999999111111111119999991111199999999111119
+9999999999999999999999999991111111111111119999999999999999111111111111111111999999999999999991111119999999999999999999999999111111111999999991111119999991111119
+9999999999999999999999999991111111111111999999999999999999111111111111111111199999999999991111111119999999999999999999999999111119999999999991111111999991111119
+9999999999999999999999999991111111111199999999999999999999111111111111111111119999999991111111111119999999999999999999999999111119999999999991111111999911111119
+9999999999999999999999111111111111199999999999999999999999999111111111111111119999999111111111111119999999999999999999999999111119999999999991111111199911111119
+9999999999999999999999111111111119999999999999999999999999999111119999911111111999999111111111111119999999999999999999999999111119999999999999111111199911111199
+9999999999999999999999111119999999999999999999999999999999999111119999991111111199999111111111111999999999999999999999999999111119999999999999911111119111111199
+9999999999999999999999111119999999999999999999999999999999999111119999999111111119999111111111999999999999999999999999999999111119999999999999911111119111111999
+9999999999999999999999111119999999999999999999999999999999999111119999999111111111999111111111999999999999999999999999999999111119999999999999991111111111111999
+9999999999999999999999111119999999999999999999999999999999999111119999999911111111999999111111999999999999999999999999999999111119999999999999991111111111111999
+9999999999999999999999111119999999999999999999999999999999999111119999999991111111199999111111199999999999999999999999999999111111199999999999999111111111119999
+9999999999999999999999111119999999999999999999999999999999999111119999999999111111119999111111119999999999999999999999999999111111111999999999999111111111119999
+9999999999999999999999111119999999999999999999999999999999999111119999999999911111119999111111119999999999999999999999999999111111111199999999999911111111199999
+9999999999999999999999111119999999999999999999999999999999999111119999999999911111119999111111111111999999999999999999999999111111111119999999999991111111199999
+9999999999999999999999111119999999999999999999999999999999999111119999999999991111119999111111111111119999999999999999999999111111111111199999999991111111199999
+9999999999999999999999111111111111111111111111111111111199999111119999999999999111119999111111111111111119999999999999999999111111111111119999999999111111999999
+9999999999999999999999111111111111111111111111111111111199999111119999999999991111119999111111111111111111119999999999999999111111111111119999999999911111999999
+9999999999999999999999111111111111111111111111111111111199999111119999999999911111119999911111111111111111111199999999999999111119111111119999999999911111999999
+9999999999999999999999111111111111111111111111111111111199999111119999999999111111119999991111111111111111111111999999999999111119911111111199999999911111999999
+9999999999999999999999111111111111111111111111111111111199999111119999999999111111119999991111111111111111111111999999999999111119999111111199999999911111999999
+9999999999999999999999111119999999999999999999999999999999999111119999999991111111199999999111111199911111111111999999999999111119911111111199999999911111999999
+9999999999999999999999111119999999999999999999999999999999999111119999999911111111999999999111111119999911111111999999999999111111111111111199999999911111999999
+9999999999999999999999111119999999999999999999999999999999999111119999999111111119999999999911111119999911111111999999999999111111111111111199999999911111999999
+9999999999999999999999111119999999999999999999999999999999999111111111191111111119999999999991111111991111111119999999999999111111111111111999999999911111199999
+9999999999999999999999111119999999999999999999999999999999999111111111111111111199999999999991111111111111111119999999999999111111111111199999999999911111199999
+9999999999999999999999111119999999999999999999999999999999999111111111111111111999999999999999111111111111111119999999999991111111111119999999999999911111199999
+9999999999999999999999111119999999999999999999999999999999999111111111111111119999999999999999111111111111111199999999999991111111111999999999999999911111199999
+9999999999999999999999111119999999999999999999999999999999999111111111111111199999999999999999911111111111119999999999999991111111199999999999999999991111199999
+9999999999999999999999111119999999999999999999999999999999999999999111111119999999999999999999991111111111999999999999999991111119999999999999999999999999999999
+9999999999999999999999111119999999999999999999999999999999999999999999999999999999999999999999991111111199999999999999999991111199999999999999999999999999999999
+9999999999999999999991111119999999999999999999999999999999999999999999999999999999999999999999999111119999999999999999999999999999999999999999999999999999999999
+9999999999999999999991111119999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999
+9999999999999999999991111119999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999
+9999999999999999999991111119999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999
+9999999999999999999991111111999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999
+9999999999999999999999911111999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999
+9999999999999999999999911111999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999
+9999999999999999999999911111999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999
+9999999999999999999999911111999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999
+9999999999999999999999911111999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999
+9999999999999999999999911111999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999
+9999999999999999999991111111999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999
+9999999999999999999991111111199999999999999999999999999999999911111999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999
+9999999999999999999991111111111999999999999999999999999999999111111999999999999999999999999999999999999999911111999999999999999999999999999999999999999999999999
+9999999999999999999991111111111111999999999999999999999999999111111999999999999999999999999999999999999991111111999999999999999999999999999999999999999999999999
+9999999999999999999991111111111111119999999999999999999999999111111999999999999999999999999999999999999111111111999999999999999999999999999999999999999999999999
+9999999999999999999999911111111111111199999999999999999999999111111999999999999999999999999999999999911111111111999999999111119999999991111199999999999999999999
+9999999999999999999999911111111111111111199999999999999999999111119999999999999999999999999999999991111111111111999999999111119999999991111199999999999999999999
+9999999999999999999999911111111111111111111999999999999999991111119999999999999999999999999999999111111111111119999999999111119999999991111199999999999999999999
+9999999999999999999999911111191111111111111111911111999999991111119991111199999999999999999999911111111111111999999999999111119999999991111199999999999999999999
+9999999999999999999999911111199911111111111111111111999999991111119991111199999999999999999991111111111111199999999999999111119999999991111199999999999999999999
+9999999999999999999999911111199999111111111111111111999999991111119991111119999999999999999111111111111119999999999999999111119999999991111199999999999999999999
+9999999999999999999999911111199999999111111111111111999999991111199991111111999999999999911111111111111999999999999999999111119999999991111199999999999999999999
+9999999999999999999999991111199999999991111111111111999999911111199991111111999999999999111111111111199999999999999999999111119999999991111199999999999999999999
+9999999999999999999999991111199999999999991111111111999999911111199991111111199999999999111111111119999999999999999999111111111111111111111199999999999999999999
+9999999999999999999999991111199999999999999911111111999999911111111111111111199999999999111111111199999999999999999999111111111111111111111111111111111999999999
+9999999999999999999999991111199999999999999911111111999999911111111111111111119999999999111111111119999999999999999999111111111111111111111111111111111999999999
+9999999999999999999999991111199999999999999111111199999999111111111111111111111199999999111111111111199999999999999999111111111111111111111111111111111999999999
+9999999999999999999999991111199999999999999111111199999999111111111111111111111199999999999111111111119999999999999999111111111111111111111111111111111999999999
+9999999999999999999999991111199999999999991111111999999999111111111111111111111199999999999911111111111199999999999999999111119999999111111111111111111999999999
+9999999999999999999999991111199999999999911111111999999999111111991111111111111119999999999999111111111119999999999999999111119999999911111999999999999999999999
+9999999999999999999999991111199999999999111111119999999999111119999999991111111119999999999999911111111111199999999999999111119999999111111999999999999999999999
+9999999999999999999999991111199999999999111111119999999991111119999999999911111111999999999999999111111111119999999999999111119999999111111999999999999999999999
+9999999999999999999999991111119999999991111111119999999991111119999999999991111111999999999999999911111111111199999999999111119999999111111999999999999999999999
+9999999999999999999999991111119999999911111111199999999991111119999999999999111111199999999999999999111111111119999999999111119999999111111999999999999999999999
+9999999999999999999999991111119999999111111111199999999991111119999999999999111111119999999999999991111111111119999999999111119999999111119999999999999999999999
+9999999999999999999999991111119999991111111119999999999991111199999999999999911111119999999999999111111111111119999999999111119999999111119999999999999999999999
+9999999999999999999999999111119999911111111199999999999991111199999999999999911111111999999999991111111111111119999999999111119999999111119999999999999999999999
+9999999999999999999999999111119999911111111999999999999991111199999999999999991111111999999999111111111111111119999999999111119999999111119999999999999999999999
+9999999999999999999999999111119999111111119999999999999991111199999999999999999111111999999911111111111119999999999999999111119999991111119999999999999999999999
+9999999999999999999999999111119991111111199999999999999991111199999999999999999111111999991111111111111999999999999999999111119999991111119999999999999999999999
+9999999999999999999999999111119911111111999999999999999999999999999999999999999911111999911111111111199999999999999999999999999999991111119999999999999999999999
+9999999999999999999999999111119111111111999999999999999999999999999999999999999999999999911111111111999999999999999999999999999999991111119999999999999999999999
+9999999999999999999999999111111111111119999999999999999999999999999999999999999999999999911111111199999999999999999999999999999999991111199999999999999999999999
+9999999999999999999999999111111111111199999999999999999999999999999999999999999999999999911111119999999999999999999999999999999999999999999999999999999999999999
+9999999999999999999999999111111111111999999999999999999999999999999999999999999999999999911111999999999999999999999999999999999999999999999999999999999999999999
+9999999999999999999999999111111111119999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999
+9999999999999999999999999111111111199999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999
+9999999999999999999999999111111111199999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999
+9999999999999999999999999111111111999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999
+9999999999999999999999999111111119999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999
+9999999999999999999999999111111199999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999
+9999999999999999999999999911111999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999
+9999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999
+`</field><data>{"commentRefs":[],"fieldData":{"img":null}}</data></shadow></value><next><block type="set_current_tilemap" id="l@gN:[Fk+0V8x#bNIY;?"><value name="tilemap"><shadow type="tiles_tilemap_editor" id="_ON=jb3Mtn~scC#qNYLY"><field name="tilemap">tilemap`level2`</field><data>{"commentRefs":[],"fieldData":{"tilemap":"level2"}}</data></shadow></value><next><block type="variables_set" id="A.xBBnQDJs(ADA}g-}!n"><field name="VAR" id="eF}GCR^+JMY5{2ovm1Az">mySprite</field><value name="VALUE"><shadow type="math_number" id="~Gh/4wbOJREdWBy[xx5]"><field name="NUM">0</field></shadow><block type="spritescreate" id="Qum,UcDgAS.ndBQzt$o|"><value name="img"><shadow type="screen_image_picker" id=";;14nvydBhC|zL]bB3-["><field name="img">img`
+..6666......6666..
+..6116......6116..
+.66f166666666f166.
+666116666666611666
+666666666666666666
+666666666666666666
+666666666666666666
+666666666666666666
+666666666666666666
+666666666666666666
+666ffffffffffff666
+666666666666666666
+666666666666666666
+666666666666666666
+666666666666666666
+666666666666666666
+.6666666666666666.
+..66666666666666..
+`</field><data>{"commentRefs":[],"fieldData":{"img":null}}</data></shadow></value><value name="kind"><shadow type="spritekind" id="*AO,]N*Qe4qmG[kU}R@m"><field name="MEMBER">Player</field></shadow></value></block></value><next><block type="Sprite_blockCombine_set" id="XS?KIQ%5PhP9Kz%!-/R]"><field name="property">Sprite.ay@set</field><value name="mySprite"><block type="variables_get" id="}T8uSkq{[QF/|GbIFa?("><field name="VAR" id="eF}GCR^+JMY5{2ovm1Az">mySprite</field></block></value><value name="value"><shadow type="math_number" id="^FQqUOMoB!MjnMVZ{(Pt"><field name="NUM">500</field></shadow></value><next><block type="camerafollow" id="IQxM3|)+n8;l#^P:bAwF"><value name="sprite"><block type="variables_get" id="4Cn}KsyR3S9`_]taz!?o"><field name="VAR" id="eF}GCR^+JMY5{2ovm1Az">mySprite</field></block></value><next><block type="Sprite_blockCombine_set" id="o?mrPqI0`E}-Kqp92(l?"><field name="property">Sprite.vx@set</field><value name="mySprite"><block type="variables_get" id="`$8JlD^z.[Kiqelv3Z7:"><field name="VAR" id="eF}GCR^+JMY5{2ovm1Az">mySprite</field></block></value><value name="value"><shadow type="math_number" id="rV~QHS3CgIZ0m*Y?iEWM"><field name="NUM">100</field></shadow></value><next><block type="mapplaceontile" id="4(eTguM)%a~k0^s/~.dH"><value name="sprite"><block type="variables_get" id="b~jlNIUio1Y#dUX6?Bxj"><field name="VAR" id="eF}GCR^+JMY5{2ovm1Az">mySprite</field></block></value><value name="loc"><shadow type="mapgettile" id="6S(u-U!@]D7%xK#4.XbJ"><value name="col"><shadow type="math_number" id="2IW*Czn98U^Q6_Pm1@Y/"><field name="NUM">0</field></shadow></value><value name="row"><shadow type="math_number" id="qldgRzhSeo8gsME*0/M%"><field name="NUM">12</field></shadow></value></shadow></value><next><block type="pxt_controls_for_of" id="yBD4W-w=oVaTtmlEv;P{"><value name="VAR"><block type="variables_get_reporter" id="M!!%gL=]x]Tk1u?N^04`" deletable="false"><field name="VAR" id=")jJK5lo.Qyl7DP16o#}a">value</field></block></value><value name="LIST"><block type="mapgettilestype" id="vHR{gJiEh5qL,6b-(Q|c"><value name="tile"><shadow type="tileset_tile_picker" id="m^:ScORr1W-QI!4*}/j8"><field name="tile">assets.tile`myTile3`</field></shadow></value></block></value><statement name="DO"><block type="variables_set" id=".$gcQ5(DUUd8Cxl;WShm"><field name="VAR" id="W/D{)8~m{@`/p]_ltJfU">mySprite2</field><value name="VALUE"><shadow type="math_number" id="`n`HRC#zZ,b[m.7RZ#,m"><field name="NUM">0</field></shadow><block type="spritescreate" id="j(sXh$*otNjO)-4nEVv["><value name="img"><shadow type="screen_image_picker" id="$|]$aC]jo9VcsmW@AKyg"><field name="img">img`
+. . . . . . . f . . . . . . . . 
+. . . . . . f f . . . . . . . . 
+. . . . . . f 5 f . . . . . . . 
+. . . . . f 5 5 f . . . . . . . 
+. . . . . f 5 5 5 f . . . . . . 
+. . . . f 5 5 5 5 f . . . . . . 
+. . . . f 5 5 5 5 5 f . . . . . 
+. . . f 5 5 5 5 5 5 f . . . . . 
+. . . f 5 5 5 5 5 5 5 f . . . . 
+. . . f 5 5 5 5 5 5 5 5 f . . . 
+. . f 5 5 5 5 5 5 5 5 5 f . . . 
+. . f 5 5 5 5 5 5 5 5 5 5 f . . 
+. f 5 5 5 5 5 5 5 5 5 5 5 f . . 
+. f 5 5 5 5 5 5 5 5 5 5 5 5 f . 
+f 5 5 5 5 5 5 5 5 5 5 5 5 5 f . 
+f f f f f f f f f f f f f f f f 
+`</field><data>{"commentRefs":[],"fieldData":{"img":null}}</data></shadow></value><value name="kind"><shadow type="spritekind" id="rCf~Gn.A7VI^n4Wf((y1"><field name="MEMBER">Enemy</field></shadow></value></block></value><next><block type="mapplaceontile" id="W({)imyzfzaW1(SR/cJ."><value name="sprite"><block type="variables_get" id="v1i|jeQ@P!}d(MQg(u^`"><field name="VAR" id="W/D{)8~m{@`/p]_ltJfU">mySprite2</field></block></value><value name="loc"><shadow type="mapgettile" id="}oyh^ww]hZa_DP]]qr-S"><value name="col"><shadow type="math_number" id=".)GB-@@S3zb[Xkjvs[Jp"><field name="NUM">0</field></shadow></value><value name="row"><shadow type="math_number" id=":,x8bJ3/ed:U2(b/`=v6"><field name="NUM">0</field></shadow></value></shadow><block type="variables_get_reporter" id="?5_Z4K7:D-vr,SNgNSgp"><field name="VAR" id=")jJK5lo.Qyl7DP16o#}a">value</field></block></value><next><block type="mapsettileat" id="9Z;)1U?1jI^NI!5,xe-T"><value name="tile"><shadow type="tileset_tile_picker" id="RHY;AI4hpH_:/o1;6b{o"><field name="tile">assets.tile`myTile2`</field></shadow></value><value name="loc"><shadow type="mapgettile" id="/2eQ#W~]4C(j|Gdn~]0V"><value name="col"><shadow type="math_number" id="WsX*A9t9$b/T=}USONcy"><field name="NUM">0</field></shadow></value><value name="row"><shadow type="math_number" id="[CghbnV}os{Y)9!Z0*/t"><field name="NUM">0</field></shadow></value></shadow><block type="variables_get_reporter" id="Nmzz[m`Z@#^+p|`{nN85"><field name="VAR" id=")jJK5lo.Qyl7DP16o#}a">value</field></block></value><next><block type="variables_change" id="jA:ju|DSEz$[!(sNw7L7"><field name="VAR" id="m-Jdspcm_|,=9e^=0trn">allowed</field><value name="VALUE"><shadow type="math_number" id="K/w$lnZ}Ln9]Nxvubjpd"><field name="NUM">1</field></shadow></value></block></next></block></next></block></next></block></statement></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></statement><statement name="ELSE"><block type="gameSplash" id="0M=}``]4ZedemVgInS;="><mutation xmlns="http://www.w3.org/1999/xhtml" _expanded="0" _input_init="true"></mutation><value name="title"><shadow type="text" id="zOaXnExw+T]MJ(.+|DgC"><field name="TEXT">Coming Soon!</field></shadow></value><value name="subtitle"><shadow type="text" id="5a6`si8agtd3:Q;[n*C%"><field name="TEXT"></field></shadow></value></block></statement></block></next></block></statement></block></next></block></next></block></next></block></statement></block><block type="keyonevent" id="SS0r9n[G~]{pz}B-TPh%" x="715" y="0"><field name="button">controller.A</field><field name="event">ControllerButtonEvent.Pressed</field><statement name="HANDLER"><block type="controls_if" id="69j52shYZ|j%pDI^T-L-"><value name="IF0"><shadow type="logic_boolean" id="Pym^Q$@7wnzWtS(8**cM"><field name="BOOL">TRUE</field></shadow><block type="variables_get" id=":19*L}Qj5jG#pozW):wX"><field name="VAR" id="m-Jdspcm_|,=9e^=0trn">allowed</field></block></value><statement name="DO0"><block type="controls_if" id="FKaObvBIa6%;Gn7pmqOY"><value name="IF0"><shadow type="logic_boolean" id="e~LrF9cqI){k~.V;C9lx"><field name="BOOL">TRUE</field></shadow><block type="logic_operation" id="d?nJQYyH;@/3K@8+$`q)"><field name="OP">OR</field><value name="A"><block type="spritehasobstacle" id="P?6KvH/WhL)R0}VC2Ok$"><field name="direction">CollisionDirection.Bottom</field><value name="sprite"><block type="variables_get" id="9!tmoRTs]jVPZl`tr~5A"><field name="VAR" id="eF}GCR^+JMY5{2ovm1Az">mySprite</field></block></value></block></value><value name="B"><block type="spritetileat" id="#oLho]Q)g7S?5L1nd$qO"><field name="direction">TileDirection.Bottom</field><value name="this"><block type="variables_get" id="aO~DeTg-c8#MnaxuaN-J"><field name="VAR" id="eF}GCR^+JMY5{2ovm1Az">mySprite</field></block></value><value name="tile"><shadow type="tileset_tile_picker" id="[eda@0l0aMl;Tp`LqTY8"><field name="tile">assets.tile`myTile6`</field></shadow></value></block></value></block></value><statement name="DO0"><block type="Sprite_blockCombine_set" id="ZS!/00:(w~Wdag7@lWe="><field name="property">Sprite.vy@set</field><value name="mySprite"><block type="variables_get" id="B8jPzg{aYsLW]0sA6kFQ"><field name="VAR" id="eF}GCR^+JMY5{2ovm1Az">mySprite</field></block></value><value name="value"><shadow type="math_number" id="7P:WDhysQ=!)25KJ%YFx"><field name="NUM">-190</field></shadow></value><next><block type="spriteFx_smoothRotate" id=".hRdHKv?hnH#S!DTW?%k"><value name="sprite"><block type="variables_get" id="8IieFA5V~,Pja[wz{sVr"><field name="VAR" id="eF}GCR^+JMY5{2ovm1Az">mySprite</field></block></value><value name="targetAngle"><shadow type="math_number" id="dE*6N-CcuJmD)|Z7}]Pl"><field name="NUM">90</field></shadow><block type="math_arithmetic" id="irT}uXbMoHRzk:o1,6)~"><field name="OP">ADD</field><value name="A"><shadow type="math_number" id="+1BZ@aC^Jm0%XXUqlE*/"><field name="NUM">0</field></shadow><block type="spriteFx_rotation" id=")@+P;rxJ/,zF$u5uErt3"><value name="sprite"><block type="variables_get" id="/cE_Kve`Z9{Xu/z_k951"><field name="VAR" id="eF}GCR^+JMY5{2ovm1Az">mySprite</field></block></value></block></value><value name="B"><shadow type="math_number" id=")D~%dQ/(gr9M_63TOH2j"><field name="NUM">179.999999999</field></shadow></value></block></value><value name="duration"><shadow type="math_number" id="Z8WULbDb![I.$x`w)nKc"><field name="NUM">300</field></shadow></value></block></next></block></statement></block></statement></block></statement></block><block type="spriteshittile" id="i;]^f2g+h^_jx%$GA)9^" x="1903" y="0"><value name="HANDLER_DRAG_PARAM_sprite"><block type="argument_reporter_custom" id="HZArVETs;JkQ`rk[09f@" deletable="false"><mutation typename="Sprite"></mutation><field name="VALUE">sprite</field></block></value><value name="kind"><shadow type="spritekind" id="P|XllIXZ!bOlFT27]$vT"><field name="MEMBER">Player</field></shadow></value><value name="tile"><shadow type="tileset_tile_picker" id="a1mT)xqNd[~Eivtc;X6n"><field name="tile">assets.tile`myTile5`</field></shadow></value><value name="HANDLER_DRAG_PARAM_location"><block type="argument_reporter_custom" id="zWu8KA4auyPLe}Z+i_:Y" deletable="false"><mutation typename="tiles.Location"></mutation><field name="VALUE">location</field></block></value><statement name="HANDLER"><block type="gameOver2" id="W^[*G,EK]R|)1OAkwn6Q"><value name="win"><shadow type="toggleWinLose" id="JXan1vx8nVZP4pU:=iWA"><field name="win">true</field></shadow></value></block></statement></block><block type="spriteshittile" id="hE9wBrY4G1Y6(396Qb{U" x="30" y="2527"><value name="HANDLER_DRAG_PARAM_sprite"><block type="argument_reporter_custom" id="{R7(XKJ!lh:rv8I%CkF5" deletable="false"><mutation typename="Sprite"></mutation><field name="VALUE">sprite</field></block></value><value name="kind"><shadow type="spritekind" id="bEWO9e2PY)i5M`|R:w3Q"><field name="MEMBER">Player</field></shadow></value><value name="tile"><shadow type="tileset_tile_picker" id="O:b|STMzZC7DhGdXaJl`"><field name="tile">sprites.dungeon.hazardLava1</field></shadow></value><value name="HANDLER_DRAG_PARAM_location"><block type="argument_reporter_custom" id="_gt:Am4MK*O%f/K4g)0j" deletable="false"><mutation typename="tiles.Location"></mutation><field name="VALUE">location</field></block></value><statement name="HANDLER"><block type="arcade_game_reset" id="mm~W[#{Ns(t1p70@]OL8"></block></statement></block><block type="spritesoverlap" id="E0YDxkJL?^u7[oT{L[+W" x="675" y="2507"><value name="HANDLER_DRAG_PARAM_sprite"><block type="argument_reporter_custom" id="w83ggF/_4jU9kv,Sw^?Y" deletable="false"><mutation typename="Sprite"></mutation><field name="VALUE">sprite</field></block></value><value name="kind"><shadow type="spritekind" id="IQ3IFkH%J-@kK:nnM6$x"><field name="MEMBER">Player</field></shadow></value><value name="HANDLER_DRAG_PARAM_otherSprite"><block type="argument_reporter_custom" id="(c2ln6p;(!;Jn*4lpkn:" deletable="false"><mutation typename="Sprite"></mutation><field name="VALUE">otherSprite</field></block></value><value name="otherKind"><shadow type="spritekind" id="-K9v;D~v:leS?!U4r//B"><field name="MEMBER">Enemy</field></shadow></value><statement name="HANDLER"><block type="arcade_game_reset" id="g$D2BAJ*WbY^MOaMQumi"></block></statement></block><block type="argument_reporter_string" id="HVPqjGi}biyu0d0.;K|D" disabled-reasons="pxt_automatic_disabled" x="1448" y="2507"><mutation localizationname="miniMenu.onButtonPressed|handlerParam|selection"></mutation><field name="VALUE">selection</field></block><block type="game_dialog_set_frame" id=";9NBGpMd+5A|v0-2i%|(" disabled-reasons="pxt_automatic_disabled" x="1607" y="2507"><value name="frame"><shadow type="dialog_image_picker" id="#e+a)_ziWtjVB2hLKmOo" disabled-reasons="pxt_automatic_disabled"><field name="img">img`
+..................................................................
+.....888..888........................................888..888.....
+...68777887778.66666.........6666666.........666666.87778877786...
+..68777777777786999666.....66699999666.....666999968777777777786..
+..687887777887899999966...6699999999966...6699999998788777788786..
+..66788777788769999999666669999999999966666999999996788777788766..
+..67777777777776999999999999999999999999999999999967777777777776..
+..633777777773366999999999999999999999999999999996633777777773366.
+.6733776666773376999999999999999999999999999999996733776666773376.
+.677776dddd67777699999999999999999999999999999999677776dddd677776.
+.6d666dddddd666d6999999999999999999999999999999996d666dddddd666d6.
+.6dddddddddddddd6999999999999999999999999999999996dddddddddddddd6.
+..6dddddddddddd699999999999999999999999999999999996dddddddddddd6..
+...666666666666999999999999999999999999999999999999666666666666...
+...699999999999999999999999999999999999999999999999999999999996...
+..66999999999999999999999999999999999999999999999999999999999966..
+..69999999999999999999999999999999999999999999999999999999999996..
+..69999999999999999999999999999999999999999999999999999999999996..
+..69999999999999999999999999999999999999999999999999999999999996..
+..69999999999999999999999999999999999999999999999999999999999966..
+..6699999999999999999999999999999999999999999999999999999999996...
+...699999999999999999999999999999999999999999999999999999999966...
+...66999999999999999999999999999999999999999999999999999999966....
+....669999999999999999999999999999999999999999999999999999996.....
+.....69999999999999999999999999999999999999999999999999999996.....
+.....69999999999999999999999999999999999999999999999999999996.....
+.....699999999999999999999999999999999999999999999999999999966....
+....66999999999999999999999999999999999999999999999999999999966...
+...669999999999999999999999999999999999999999999999999999999996...
+...6999999999999999999999999999999999999999999999999999999999966..
+..66999999999999999999999999999999999999999999999999999999999996..
+..69999999999999999999999999999999999999999999999999999999999996..
+..69999999999999999999999999999999999999999999999999999999999996..
+..69999999999999999999999999999999999999999999999999999999999996..
+..69999999999999999999999999999999999999999999999999999999999996..
+..69999999999999999999999999999999999999999999999999999999999966..
+..6699999999999999999999999999999999999999999999999999999999996...
+...699999999999999999999999999999999999999999999999999999999966...
+...66999999999999999999999999999999999999999999999999999999966....
+....669999999999999999999999999999999999999999999999999999996.....
+.....69999999999999999999999999999999999999999999999999999996.....
+.....69999999999999999999999999999999999999999999999999999996.....
+.....699999999999999999999999999999999999999999999999999999966....
+....66999999999999999999999999999999999999999999999999999999966...
+...669999999999999999999999999999999999999999999999999999999996...
+...6999999999999999999999999999999999999999999999999999999999966..
+..66999999999999999999999999999999999999999999999999999999999996..
+..69999999999999999999999999999999999999999999999999999999999996..
+..69999999999999999999999999999999999999999999999999999999999996..
+..69999999999999999999999999999999999999999999999999999999999996..
+..66999999999999999999999999999999999999999999999999999999999966..
+...699999999999999999999999999999999999999999999999999999999996...
+...668889988899999999999999999999999999999999999999998889988866...
+....8777887778999999999999999999999999999999999999998777887778....
+...877777777778999999999999999999999999999999999999877777777778...
+...878877778878999999999999999999999999999999999999878877778878...
+...678877778876999999999999999999999999999999999999678877778876...
+..67777777777776999999999999999999999999999999999967777777777776..
+..633777777773366999999999999999999999999999999996633777777773366.
+.6733776666773376999999999999999999999999999999996733776666773376.
+.677776dddd67777699999966666999999999996666699999677776dddd677776.
+.6d666dddddd666d69999966...6699999999966...6699996d666dddddd666d6.
+.6dddddddddddddd6999666.....66699999666.....666996dddddddddddddd6.
+..6dddddddddddd666666.........6666666.........66666dddddddddddd6..
+...666666666666....................................666666666666...
+..................................................................
+`</field><data>{"commentRefs":[],"fieldData":{"img":null}}</data></shadow></value></block></xml>
